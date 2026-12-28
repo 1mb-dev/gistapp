@@ -22,15 +22,15 @@
   },
   "dependencies": {
     "@astrojs/sitemap": "^3.7.8",
-    "astro": "^7.5.2"
+    "astro": "^7.5.3"
   },
   "devDependencies": {
     "@astrojs/check": "^0.9.12",
-    "@cloudflare/workers-types": "^5.20261217.1",
+    "@cloudflare/workers-types": "^5.20261223.1",
     "prettier": "^3.10.3",
     "prettier-plugin-astro": "^0.14.1",
     "typescript": "^6.0.3",
     "vitest": "^4.1.11",
-    "wrangler": "^4.176.0"
+    "wrangler": "^4.177.0"
   }
 }
